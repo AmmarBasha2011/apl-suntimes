@@ -1,0 +1,20 @@
+{
+  "name": "suntimes",
+  "package": "suntimes",
+  "version": "1.0.0",
+  "title": "مكتبة suntimes — مكتبة suntimes للغة APL للغة APL",
+  "description": "مكتبة suntimes للغة APL. كلمات عربية للغة APL تلف حزمة suntimes.",
+  "entry": "suntimes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "suntimes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "suntimes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-suntimes"
+}
